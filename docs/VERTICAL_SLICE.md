@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Build the smallest playable scene that demonstrates how the game's core pillars fit together. The slice should be intentionally tiny; it is not a miniature finished game.
+Build the smallest playable browser scene that demonstrates how the game's core pillars fit together. It should launch from a local development web server and run in a supported desktop browser. The slice should be intentionally tiny; it is not a miniature finished game.
 
 ## Required proof points
 
@@ -50,7 +50,7 @@ Build the smallest playable scene that demonstrates how the game's core pillars 
 
 ## Suggested acceptance checklist
 
-- [ ] Project opens and runs in the selected engine.
+- [ ] The game loads and runs in a browser from a local development server, without a desktop game-engine runtime.
 - [ ] A player can move freely in the 3D scene.
 - [ ] The scene reads visually as 3D pixel art.
 - [ ] Isometric view is active.
