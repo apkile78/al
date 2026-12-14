@@ -10,11 +10,22 @@
 - The world should support separate body-part health, injuries, broken bones, and an infection-related system.
 - Slow and fast zombies are distinct types.
 
+## Confirmed platform direction
+- The game must run in a web browser.
+- The project direction is a custom game engine and custom game systems, not a prebuilt engine such as Unity, Unreal, or Godot.
+
+## Proposed browser technology (not yet locked)
+- TypeScript for application and engine code.
+- WebGL 2 for the initial browser renderer, with a custom rendering pipeline. WebGPU can be evaluated later as an optional backend when browser support and project needs justify it.
+- HTML/CSS for menus and browser-facing interface elements.
+- Browser storage for early local saves; a server/backend is a later decision if shared or online worlds are required.
+- Use browser APIs and focused low-level libraries where useful; 'custom engine' does not require reimplementing the browser, operating system, or GPU drivers.
+
 ## Not yet selected
-- Game engine and version.
-- Programming language.
-- Target platform(s).
-- Rendering pipeline for the 3D pixel-art look.
+- Exact programming language/toolchain configuration.
+- Rendering pipeline details for the 3D pixel-art look.
+- Input/control scheme.
+- Build tooling and test framework.
 - Input/control scheme.
 - Exact camera projection and angle.
 - Exact visibility/fog-of-war rules and wall cutaway behavior.
