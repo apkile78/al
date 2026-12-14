@@ -4,7 +4,7 @@ An original post-apocalyptic survival game built around a fully 3D world present
 
 ## Status
 
-Pre-production foundation. The repository was empty when work began, so this first milestone establishes the design baseline and a deliberately small vertical-slice target before choosing an engine or committing to implementation-specific architecture.
+Pre-production foundation for a custom browser game. The project will run in a web browser; it will not target a desktop executable as its primary release.
 
 ## Current direction
 
