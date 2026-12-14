@@ -1,31 +1,36 @@
 # Project AL
 
-An original post-apocalyptic survival game built around a fully 3D world presented in a pixel-art visual style.
+An original post-apocalyptic survival game built as a custom browser game. The world is fully 3D with a pixel-art presentation.
 
-## Status
+## Run the prototype
 
-Pre-production foundation for a custom browser game. The project will run in a web browser; it will not target a desktop executable as its primary release.
+Requirements: Node.js 20 or newer.
 
-## Current direction
+```bash
+npm install
+npm run dev
+```
 
-- Survival game in an original post-apocalyptic setting.
-- A virus is present in everyone; people whose immune systems fail to contain it become zombies after death.
-- Two distinct zombie types: slow and fast.
-- Zombie intelligence is limited and fixed: not entirely stupid, but not human-level intelligent. Their behavior has been described as hive-mind-like without a hive; the exact mechanics are intentionally undefined.
-- Fully 3D world and free player movement, presented through a 3D pixel-art visual style to keep asset production manageable.
-- Target world scale is 1:1.
-- Procedural world generation is a core goal.
-- Camera direction: isometric, with visibility restricted by what the player character can see.
-- Player condition includes separate body-part health, injuries, broken bones, and an infection-related system. The exact relationship between the player's infection mechanic and the latent virus carried by everyone still needs design clarification.
+Open the local URL printed by Vite (normally http://localhost:5173).
 
-## First vertical slice
+Build a production bundle with `npm run build`; preview it with `npm run preview`.
 
-The first playable prototype should prove a tiny, connected example of the game's major pillars: 3D pixel-art presentation, free movement, isometric line of sight, a small generated environment, a modular building, a vehicle representation, basic body-part condition, and both zombie types.
+## Current prototype
 
-This is a proof of integration, not a content-complete game. Details marked undecided in the design documents must not be silently treated as final decisions.
+The first implementation milestone is a custom WebGL 2 renderer running in the browser. It currently draws a low-resolution 3D blockout scene, an isometric-style follow camera, and a player placeholder with continuous WASD/arrow-key movement.
 
-## Documentation
+This is a technical foundation, not yet the complete vertical slice. World generation, collision, visibility/occlusion, buildings, vehicles, zombies, body-part condition, and persistence remain to be implemented.
+
+## Project direction
+
+- Browser-first; no desktop game-engine runtime.
+- Custom engine and gameplay systems; no Unity, Unreal, or Godot.
+- TypeScript and WebGL 2 for the initial implementation.
+- Free 3D player movement and a 1:1 world-scale target.
+- Procedural world generation and character-based visibility are core goals.
+
+## Design documents
 
 - [Game design baseline](docs/GAME_DESIGN.md)
 - [Vertical-slice scope](docs/VERTICAL_SLICE.md)
-- [Technical decisions and open questions](docs/TECHNICAL_DECISIONS.md)
+- [Technical decisions](docs/TECHNICAL_DECISIONS.md)
